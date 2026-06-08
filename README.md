@@ -2,20 +2,21 @@
 
 🎓 Computer Science Student
 
-💻 Backend & AI Engineering Enthusiast  
+💻 Backend & AI Engineering 
 ☕ Java Developer
 
-I enjoy building scalable backend systems and AI-powered applications that solve real-world problems. My interests lie at the intersection of software engineering, information retrieval, and machine learning.
+## 🚀 About Me
+- 🔭 Currently focused on RAG systems and LLM integrations
+- 🌱 Learning advanced backend architecture patterns
 
 
+## 🛠 Tech Stack
+- **Languages:** Java, Python, SQL
 
-### 🛠 Tech Stack
-**Languages:** Java, Python, SQL
+- **Backend:** Spring Boot, FastAPI, REST APIs
 
-**Backend:** Spring Boot, FastAPI, REST APIs
+- **AI & Data:** RAG, LLMs, Vector Databases, Embeddings
 
-**AI & Data:** RAG, LLMs, Vector Databases, Embeddings
+- **Databases:** MySQL, MongoDB, PostgreSQL
 
-**Databases:** MySQL, MongoDB, PostgreSQL
-
-**Tools:** Git, GitHub
+- **Tools:** Git, GitHub
