@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Raashi Sharma 👋
 
-<!--
-**raashi2120/raashi2120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+💻 Backend & AI Engineering Enthusiast  
+☕ Java Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building scalable backend systems and AI-powered applications that solve real-world problems. My interests lie at the intersection of software engineering, information retrieval, and machine learning.
+
+
+
+### 🛠 Tech Stack
+**Languages:** Java, Python, SQL
+
+**Backend:** Spring Boot, FastAPI, REST APIs
+
+**AI & Data:** RAG, LLMs, Vector Databases, Embeddings
+
+**Databases:** MySQL, MongoDB, PostgreSQL
+
+**Tools:** Git, GitHub
