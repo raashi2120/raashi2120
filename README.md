@@ -3,6 +3,7 @@
 🎓 Computer Science Student
 
 💻 Backend Software/AI Engineering 
+
 ☕ Java Developer
 
 ## 🚀 About Me
