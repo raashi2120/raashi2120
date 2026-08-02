@@ -1,4 +1,4 @@
-# Hi, I'm Raashi Sharma 👋
+# Hi, I'm Raashi Sharma 
 
 🎓 Computer Science Student
 
