@@ -41,10 +41,7 @@ An interactive IR + NLP system that retrieves relevant news articles and generat
 - **Features:** Hybrid unigram-bigram IR ranking, grounded summarization, follow-up QA, headline extraction, fake vs real news detection, trivia game generation
 - [Repository](https://github.com/raashi2120/News-Summarizer)
 
-#### **Legal Document Summarizer**
-Intelligent document analysis and summarization system for legal documents
-- **Tech:** Python, LLMs
-- [Repository](https://github.com/raashi2120/Legal_Document_Summarizer)
+
 
 ---
 
